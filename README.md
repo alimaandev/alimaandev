@@ -1,28 +1,62 @@
+# Ali Sher
+
+**Software Engineer · Developer Tools · AI Systems**
+
+```bash
+$ whoami
+Ali Sher — software engineer building things that solve real problems.
+```
+
+I build software, explore systems, and turn ideas into working products.
+
+Currently focused on:
+- Building useful developer tools and AI-powered products.
+- Understanding backend engineering, system design, and infrastructure.
+- Shipping open-source projects and learning through real-world problems.
+
+### `01 / Selected Work`
+
+| Project | What it does |
+|---|---|
+| [Ripple](https://github.com/alimaandev/ripple) | Dependency risk analysis for npm projects. |
+| [Friday](https://github.com/alimaandev/Friday) | A local AI-powered command center. |
+| [Simpaudio](https://github.com/alimaandev/simpaudio) | Offline text-to-speech and audio tools. |
+
+### `02 / Tech Stack`
+
+**Languages**
+
+`TypeScript` `JavaScript` `Python` `SQL` `Go`
+
+**Frontend**
+
+`React` `Next.js` `Tailwind CSS` `Three.js`
+
+**Backend & Infrastructure**
+
+`Node.js` `Express` `FastAPI` `PostgreSQL` `MongoDB` `Redis` `Docker`
+
+**AI / ML**
+
+`OpenAI API` `RAG` `LangChain` `Hugging Face`
+
+### `03 / GitHub Activity`
+
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/wordmark?username=alimaandev&theme=aurora&label=Ali%20Sher&mode=light" /><img src="https://www.gitskins.com/api/section/wordmark?username=alimaandev&theme=aurora&label=Ali%20Sher" width="100%" alt="Ali Sher" /></picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=alimaandev&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alimaandev&layout=compact&hide_border=true&theme=transparent" height="165" />
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/system-scan?username=alimaandev&theme=aurora&mode=dark" /><img src="https://www.gitskins.com/api/section/system-scan?username=alimaandev&theme=aurora" width="100%" alt="ASCII profile scan" /></picture>
+  <img src="https://streak-stats.demolab.com?user=alimaandev&theme=transparent&hide_border=true" width="70%" />
 </p>
 
-<hr />
+### `04 / Find Me`
 
-### 🌐 Connect
+[Portfolio](https://alimaandev.vercel.app) · [LinkedIn](https://linkedin.com/in/alimaandev) · [X](https://x.com/alimaandev) · [Email](mailto:alimaandev@gmail.com)
 
-I am always open to discussing system design, open-source collaboration, and complex engineering challenges.
+---
 
-<div align="center">
-  <a href="https://alimaandev.vercel.app" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=code&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/alimaandev" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:alimaandev@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://x.com/alimaandev" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
-  </a>
-</div>
+<p align="center">
+  <sub>Building. Breaking. Understanding. Rebuilding.</sub>
+</p>
