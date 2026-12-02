@@ -2,11 +2,7 @@
 
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/wordmark?username=alimaandev&theme=aurora&label=Ali%20Sher" width="100%" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&repeat=true&width=650&lines=Software+Engineer;Building+Developer+Tools;Exploring+AI+%26+Systems;Turning+Ideas+Into+Software" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=96&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&repeat=true&width=650&lines=Software+Engineer;Building+Developer+Tools;Exploring+AI+%26+Systems;Turning+Ideas+Into+Software" />
 
 <br/>
 
