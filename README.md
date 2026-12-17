@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/ascii-portrait.png" width="100%" />
+      <img src="./ascii-portrait.png" width="100%" />
     </td>
     <td width="50%" valign="top">
       <!-- Your profile information here -->
