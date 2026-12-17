@@ -1,35 +1,26 @@
 <table>
 <tr>
-<td width="45%" valign="top">
+<td width="50%" valign="middle">
 
-<!-- LEFT SIDE: ASCII PORTRAIT -->
-
-<img src="./ascii-portrait.png" width="100%">
+<img src="./ascii-portrait.png" width="100%" />
 
 </td>
-<td width="55%" valign="top">
-
-<!-- RIGHT SIDE: YOUR INFORMATION -->
+<td width="50%" valign="middle">
 
 <pre>
 ALI SHER
-────────────────────────────
+────────────────────────
 
-SOFTWARE ENGINEER / BUILDER
-
-> Building software.
-> Exploring systems.
+SOFTWARE ENGINEER
 
 CURRENTLY
 • Learning Go
 • Systems programming
-• Backend architecture
-• Developer tools
+• Backend engineering
 
 LANGUAGES
 • TypeScript
-• JavaScript
-• Go (learning)
+• Go
 • Python
 • SQL
 
@@ -42,10 +33,8 @@ INTERESTS
 • Operating systems
 • Compilers
 • Distributed systems
-• Database internals
-• Artificial intelligence
+• AI engineering
 
-GITHUB
 github.com/alimaandev
 </pre>
 
