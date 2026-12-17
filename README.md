@@ -2,7 +2,7 @@
 <tr>
 <td width="50%" valign="middle">
      
-<img src="./ascii-portrait.png" width="100%" />
+<img src="./img.png" width="100%" />
 
 </td>
 <td width="50%" valign="middle">
