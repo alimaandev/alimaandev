@@ -4,7 +4,7 @@
 
 <!-- LEFT SIDE: ASCII PORTRAIT -->
 
-<img src="./assets/ascii-portrait.png" width="100%">
+<img src="./ascii-portrait.png" width="100%">
 
 </td>
 <td width="55%" valign="top">
