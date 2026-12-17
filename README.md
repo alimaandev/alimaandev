@@ -1,17 +1,8 @@
 <table>
 <tr>
 <td width="50%" valign="middle">
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./ascii-portrait.png" width="100%" />
-    </td>
-    <td width="50%" valign="top">
-      <!-- Your profile information here -->
-    </td>
-  </tr>
-</table>
+     
+<img src="./ascii-portrait.png" width="100%" />
 
 </td>
 <td width="50%" valign="middle">
